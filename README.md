@@ -25,7 +25,6 @@ past_quest:  Club Med · Data Quality & Logistics Methods (EMEA)
 superpower:  sit with the business, find the real pain, ship the AI system that removes it
 main_stack:  [Python, TypeScript, LangGraph, FastAPI, Next.js, SQL, dbt, GCP]
 currently:   [agentic workflows, RAG evaluation, cost & latency budgets, open-weight LLMs]
-next_quest:  deploy frontier AI with enterprise customers, end to end
 ```
 
 ## 🎮 Player stats
@@ -66,7 +65,6 @@ flowchart LR
 | ⚖️ | [**Pay-Equity Audit**](https://github.com/rcacarie-png/Pay-Equity-Audit) | Regulator-style audit: a pay model trained without sex, race or their proxies, then gaps per group | LightGBM + Optuna, isotonic calibration, **ROC-AUC 0.893** on 9.7k test people | ✅ defended |
 | 🏟️ | [**Redgrave Data Platform**](https://github.com/rcacarie-png/redgrave-platform) | Medallion data platform for a football club: dbt running **inside Snowflake**, infra as code | bronze → silver → gold, 18 tests, source freshness, scheduled Snowflake task, Terraform | ✅ PASS=25 |
 | 🛍️ | [**Albert's Marketplace LLM**](https://github.com/rcacarie-png/llm_funda_-_API_integration_Project_Group_9) | LLM component for a beauty e-commerce: classifier, structured extraction, RAG | 30 cases × 3 prompting strategies, prompt-injection guardrails, **cost per 1,000 calls** | ✅ team project |
-| 🧠 | **Master Learner** 🔒 | Turns raw lecture transcripts into course sheets + spaced-repetition quizzes, prioritised by upcoming exams, gamified with a leaderboard | TypeScript, Supabase, Vercel, LLM pipeline, PRD-first, **0 € infra by design** | 🚧 building |
 | 🎧 | **Music Scout** 🔒 | Autonomous weekly agent watching ~200 artists on YouTube and mailing a recap | YouTube Data API v3, GitHub Actions cron, Render, Gmail API | ✅ running |
 | 🏃 | **Nyxia Pulse** 🔒 | Mobile app to form sports groups, with "Fitty", an AI assistant for group search | Flutter, Firebase, Cloud Run, Vertex AI, Garmin / Apple / Google Fit | 🚧 beta |
 | 📦 | **HS Code Finder** 🔒 | Internal Club Med tool: customs-code matching for thousands of items | Python, RapidFuzz, scraped tariff DB, **deployed on Streamlit Cloud** | ✅ in prod |
@@ -85,7 +83,7 @@ flowchart LR
 <tr>
 <td align="center">🏛️<br/><b>Process owner</b><br/><sub>Wrote and ran governance workshops for Club Med's article lifecycle procedure</sub></td>
 <td align="center">🧱<br/><b>AI strategist</b><br/><sub>AI transformation strategy for LEGO, pitched as a 3D world built brick by brick</sub></td>
-<td align="center">💸<br/><b>0 € stack</b><br/><sub>Production apps on free tiers: Vercel, Render, Firebase, Supabase, Actions</sub></td>
+<td align="center">🚀<br/><b>Idea to prod</b><br/><sub>Takes products from a blank page to live users, end to end, fast and lean</sub></td>
 <td align="center">🤖<br/><b>Agent wrangler</b><br/><sub>Ships AI agents into real client workflows, daily, at Idoption</sub></td>
 </tr>
 </table>
@@ -124,7 +122,6 @@ flowchart LR
 + now   · MSc Data & AI (double degree)            @ Albert School × Mines Paris - PSL
 + quest · Hackathon prototype shipped to the jury  @ L'Étudiant × Albert School
 + prev  · Data Quality & Logistics Methods         @ Club Med (EMEA)
-! next  · Forward deployed with frontier models, wherever customers need them
 ```
 
 <div align="center">
